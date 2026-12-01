@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "Teaching assistant during my PhD at the University of Orléans, in the Computing Department.",
+          description: "Supervision and teaching.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
