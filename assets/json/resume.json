@@ -32,7 +32,7 @@
       "startDate": "2025-04",
       "endDate": "2026-10",
       "summary": "Focusing on quantum optimization via analog quantum computing with Simon Apers and Elie Bermot",
-      "highlights": ["Non-convex optimization via adiabatic quantum computing", "Short-time performance of continuous-time quantum algorithms"]
+      "highlights": ["Non-convex optimization via adiabatic quantum computing", "Short-time performance of continuous-time quantum algorithms", "Supervised the 6-month Master internship of Andrea Cosentino (Master Quantum Information, Sorbonne Université) on analog quantum computing for quantum MaxCut", "Supervised a research project with PhD student Ugo Nzongani (LIS Marseille, ENSTA Paris), leading to Scaling QAOA (qCCL 2026)"]
     },
     {
       "name": "Quantum Information and Communication, Université Libre de Bruxelles",
