@@ -32,4 +32,3 @@ Hey I'm Arthur. I'm a [Momentum MSCA](https://momentummsca.mta.hu/) postdoctoral
 At the moment my research lies at the intersection of theoretical computer science and physics. You can find my publications on the [publications page](/publications/). In my [thesis manuscript](https://theses.hal.science/tel-04706199v1/file/2024ORLE1017_va.pdf), I tried my best to give a pedagogical historical introduction of analog quantum computing, slowly narrowing the subject toward my PhD.
 
 I'm driven by curiosity: I explore unknown areas and aim to uncover the basic, low-level mechanisms that explain them.
-

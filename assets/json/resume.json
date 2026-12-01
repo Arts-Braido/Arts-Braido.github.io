@@ -32,7 +32,12 @@
       "startDate": "2025-04",
       "endDate": "2026-10",
       "summary": "Focusing on quantum optimization via analog quantum computing with Simon Apers and Elie Bermot",
-      "highlights": ["Non-convex optimization via adiabatic quantum computing", "Short-time performance of continuous-time quantum algorithms", "Supervised the 6-month Master internship of Andrea Cosentino (Master Quantum Information, Sorbonne Université) on analog quantum computing for quantum MaxCut", "Supervised a research project with PhD student Ugo Nzongani (LIS Marseille, ENSTA Paris), leading to Scaling QAOA (qCCL 2026)"]
+      "highlights": [
+        "Non-convex optimization via adiabatic quantum computing",
+        "Short-time performance of continuous-time quantum algorithms",
+        "Supervised the 6-month Master internship of Andrea Cosentino (Master Quantum Information, Sorbonne Université) on analog quantum computing for quantum MaxCut",
+        "Supervised a research project with PhD student Ugo Nzongani (LIS Marseille, ENSTA Paris), leading to Scaling QAOA (qCCL 2026)"
+      ]
     },
     {
       "name": "Quantum Information and Communication, Université Libre de Bruxelles",
@@ -66,7 +71,7 @@
       "startDate": "2021-02",
       "endDate": "2024-04",
       "score": "Excellent",
-      "courses": ["Analog quantum computing","Lieb-Robinson bound","Perturbative theory","Spectral graph theory","PCP theorem"]
+      "courses": ["Analog quantum computing", "Lieb-Robinson bound", "Perturbative theory", "Spectral graph theory", "PCP theorem"]
     },
     {
       "institution": "Imperial College London, UK",
@@ -77,7 +82,16 @@
       "startDate": "2018-10",
       "endDate": "2019-09",
       "score": "Distinction",
-      "courses": ["Quantum Programming","Probabilistic Inference","Machine Learning","Deep Learning","Reinforcement Learning","Privacy Engineering","Prolog","Modal Logic"]
+      "courses": [
+        "Quantum Programming",
+        "Probabilistic Inference",
+        "Machine Learning",
+        "Deep Learning",
+        "Reinforcement Learning",
+        "Privacy Engineering",
+        "Prolog",
+        "Modal Logic"
+      ]
     },
     {
       "institution": "ISAE Supaero, France",
@@ -88,7 +102,7 @@
       "startDate": "2016-09",
       "endDate": "2020-10",
       "score": "GPA=4.2",
-      "courses": ["Probabilistic Algorithms","Machine Learning","Data Science","Decision Science"]
+      "courses": ["Probabilistic Algorithms", "Machine Learning", "Data Science", "Decision Science"]
     },
     {
       "institution": "Lycée Sainte-Geneviève",
@@ -99,7 +113,7 @@
       "startDate": "2014-09",
       "endDate": "2016-06",
       "score": "Excellent",
-      "courses": ["Intensive abstract Maths","Physics","Engineering science","Philosophy","Sports"]
+      "courses": ["Intensive abstract Maths", "Physics", "Engineering science", "Philosophy", "Sports"]
     }
   ],
   "skills": [
@@ -107,11 +121,7 @@
       "name": "Programming",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Julia",
-        "Python",
-        "C"
-      ]
+      "keywords": ["Julia", "Python", "C"]
     },
     {
       "name": "Mathematical Tools",
@@ -143,40 +153,22 @@
     {
       "name": "Sports",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Squash",
-        "Climbing",
-        "Rugby"
-      ]
+      "keywords": ["Squash", "Climbing", "Rugby"]
     },
     {
       "name": "Quantum stuff",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Quantum mechanics",
-        "Quantum Computing",
-        "Quantum Information"
-      ]
+      "keywords": ["Quantum mechanics", "Quantum Computing", "Quantum Information"]
     },
     {
       "name": "Consciousness",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Meditation",
-        "Conscious state",
-        "Integrated Information Theory",
-        "Global Workspace Theory"
-      ]
+      "keywords": ["Meditation", "Conscious state", "Integrated Information Theory", "Global Workspace Theory"]
     },
     {
       "name": "Extra",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Applied Philosophy",
-        "Human Psychology",
-        "Puzzle solving",
-        "Origami"
-      ]
+      "keywords": ["Applied Philosophy", "Human Psychology", "Puzzle solving", "Origami"]
     }
   ]
 }
